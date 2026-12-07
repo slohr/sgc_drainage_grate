@@ -17,3 +17,5 @@ Details for the tray (since you can specify dimensions and color):
 • Height: Height: 1.5in
 
 • Color: Pure Black
+
+images_of_use folder has pictures of the printed device in use.
